@@ -4,10 +4,6 @@
 
 </div>
 
-<div align = center>
-  
-  ### 👋 Hi there, Welcome to my Github👋
-
 <h3 align="center">🛠 Experience 🛠</h3>
 <div align="center">
   <strong>Undergraduate Researcher</strong> at <em>Dongguk University</em> (2023 - 2024)<br>
@@ -41,23 +37,23 @@ RGB and Thermal Imaging Cameras in Low-Light Environment.pdf]</a> <br>
 </div>
 
 <!--내용 부분-->
-<h3 align="center"> 🔧 Tech Stacks 🔧</h3>
+<!--<h3 align="center"> 🔧 Tech Stacks 🔧</h3>
 
 <!-- 프론트 부분 (HTML, CSS, JavaScript) -->
-<div align="center">
-  <img src="https://img.shields.io/badge/html5-E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/css3-1572B6.svg?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/javascript-F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=20232a" />
-</div>
+<!--<div align="center">
+<!--  <img src="https://img.shields.io/badge/html5-E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" />
+<!--  <img src="https://img.shields.io/badge/css3-1572B6.svg?style=for-the-badge&logo=css3&logoColor=white" />
+<!--  <img src="https://img.shields.io/badge/javascript-F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=20232a" />
+<!--</div>
 
 <!-- 백엔드 부분 (파이썬, 장고, 자바, 스프링) -->
-<div align="center">
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
-  <img src="https://img.shields.io/badge/java-007396?style=for-the-badge&logo=java&logoColor=white" />    
-  <img src="https://img.shields.io/badge/spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-navy?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-</div>
+<!--<div align="center">
+  <!--<img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
+  <!--<img src="https://img.shields.io/badge/java-007396?style=for-the-badge&logo=java&logoColor=white" />    
+  <!--<img src="https://img.shields.io/badge/spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
+  <!--<img src="https://img.shields.io/badge/MySQL-navy?style=for-the-badge&logo=mysql&logoColor=white" />
+  <!--<img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+<!--</div> 
 
 
 <h3 align="center">📫 Contact 📫</h3>
